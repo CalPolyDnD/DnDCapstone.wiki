@@ -21,7 +21,7 @@ PyCharm Community v. 2018.2.5
 ## Unit Testing Framework 
 PyTest
 ## Acceptance Testing Framework
-Cucumber
+RobotFramework
 ## Continuous Integration
 TravisCI
 
