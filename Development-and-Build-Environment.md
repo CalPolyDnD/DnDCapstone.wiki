@@ -11,7 +11,7 @@ PyCharm Community v. 2018.2.5
 	Python and Django comprise our primary backed as well as our webserver hosting the webpage.
 	PyTest is a Unit Testing framework, while RobotFramework is an Acceptance Testing framework.
 		
-        NPM with packages:
+	NPM with packages:
 		React==16.6.3 (npm install create-react-app)
 		ReactScripts=16.6.3 (npm install create-react scripts)
 		FilePond==3.3.2 (npm install react-filepond filepond --save)
