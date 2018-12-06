@@ -5,9 +5,15 @@ PyCharm Community v. 2018.2.5
 
 ## Required Dependencies:
 	Python 3.7 with packages:
-		Django==2.1.3
-		pytest==4.0.1
-		robotframework==3.0.4
+		boto3==1.9.57
+                Django==2.1.3
+                node==0.9.22
+                numpy==1.15.3
+                pandas==0.23.4
+                pytest==4.0.1
+                scikit-learn==0.20.0
+                scipy==1.1.0
+
 	Python and Django comprise our primary backed as well as our webserver hosting the webpage.
 	PyTest is a Unit Testing framework, while RobotFramework is an Acceptance Testing framework.
 		
