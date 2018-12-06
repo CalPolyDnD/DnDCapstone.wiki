@@ -18,9 +18,9 @@ PyCharm Community v. 2018.2.5
 	PyTest is a Unit Testing framework, while RobotFramework is an Acceptance Testing framework.
 		
 	NPM with packages:
-		React==16.6.3 (npm install create-react-app)
-		ReactScripts=16.6.3 (npm install create-react scripts)
-		FilePond==3.3.2 (npm install react-filepond filepond --save)
+                React==16.6.3 (npm install create-react-app)
+                ReactScripts=16.6.3 (npm install create-react scripts)
+                FilePond==3.3.2 (npm install react-filepond filepond --save)
 	NPM is needed to install React, which is what our webpages are based on. ReactScripts is needed to run and build the react files.
 	FilePond is a package used in tandem with React to make file uploads to remote servers.
 		
