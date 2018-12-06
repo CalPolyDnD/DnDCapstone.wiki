@@ -13,6 +13,7 @@ PyCharm Community v. 2018.2.5
                 pytest==4.0.1
                 scikit-learn==0.20.0
                 scipy==1.1.0
+        To install all dependencies (even ones not listed here),  run "pip install -r dependencies.txt" from the root directory.
 
 	Python and Django comprise our primary backed as well as our webserver hosting the webpage.
 	PyTest is a Unit Testing framework, while RobotFramework is an Acceptance Testing framework.
@@ -23,6 +24,7 @@ PyCharm Community v. 2018.2.5
                 FilePond==3.3.2 (npm install react-filepond filepond --save)
 	NPM is needed to install React, which is what our webpages are based on. ReactScripts is needed to run and build the react files.
 	FilePond is a package used in tandem with React to make file uploads to remote servers.
+        To install all dependencies, run "npm install" from the 'dmsite/venv' folder.
 		
 ## Unit Testing Framework 
 PyTest
