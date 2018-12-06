@@ -22,9 +22,10 @@ PyCharm Community v. 2018.2.5
                 React==16.6.3 (npm install create-react-app)
                 ReactScripts=16.6.3 (npm install create-react scripts)
                 FilePond==3.3.2 (npm install react-filepond filepond --save)
+        To install all dependencies, run "npm install" from the 'dmsite/venv' folder.
+
 	NPM is needed to install React, which is what our webpages are based on. ReactScripts is needed to run and build the react files.
 	FilePond is a package used in tandem with React to make file uploads to remote servers.
-        To install all dependencies, run "npm install" from the 'dmsite/venv' folder.
 		
 ## Unit Testing Framework 
 PyTest
