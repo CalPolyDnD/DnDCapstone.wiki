@@ -5,7 +5,7 @@ PyCharm Community v. 2018.2.5
 
 ## Required Dependencies:
 	Python 3.7 with packages:
-		boto3==1.9.57
+                boto3==1.9.57
                 Django==2.1.3
                 node==0.9.22
                 numpy==1.15.3
