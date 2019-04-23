@@ -5,10 +5,10 @@ PyCharm Community v. 2018.2.5
 
 ## Required Dependencies:
 	Python 3.7: Compromises the code base for our backend.
-        To install all dependencies (even ones not listed here),  run "" from the "dmsite" directory.
+        To install all dependencies (even ones not listed here),  run "setup" from the "dmsite" directory.
 		
 	NPM: Used to run React, our primary frontend tool.
-        To install all dependencies, run "npm install" from the 'dmsite/venv' folder.
+        To install all dependencies, run "setup" from the "dmsite" directory.
 		
 ## Unit Testing Framework 
 PyTest
